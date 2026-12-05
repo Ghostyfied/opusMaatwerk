@@ -11,7 +11,12 @@ const ssgOptions: ViteSSGOptions = {
   includedRoutes: (paths) => paths.filter((path) => !path.includes(':')),
 }
 
+// Empty on a custom domain, "/<repo>" while served from <user>.github.io/<repo>.
+// The deploy workflow sets this from the GitHub Pages configuration.
+const base = `${process.env.BASE_PATH ?? ''}/`
+
 export default defineConfig({
+  base,
   plugins: [vue(), imagetools()],
   ssgOptions,
 } as Parameters<typeof defineConfig>[0] & { ssgOptions: ViteSSGOptions })

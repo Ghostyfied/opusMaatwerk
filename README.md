@@ -53,7 +53,10 @@ Vervang `src/assets/logo.jpg` door de nieuwe versie (vierkant). Bij een ander be
 ## Publiceren
 
 Elke push naar `main` bouwt de site en zet hem op GitHub Pages
-(`.github/workflows/deploy.yml`). Eenmalig instellen in de repository:
+(`.github/workflows/deploy.yml`). Zonder eigen domein staat de site op
+`https://<github-gebruikersnaam>.github.io/opusMaatwerk/`; het juiste basispad wordt bij het bouwen
+automatisch ingesteld, dus bij het koppelen van het domein hoeft er niets in de code te veranderen.
+Eenmalig instellen in de repository:
 
 1. **Settings → Pages → Source**: kies *GitHub Actions*.
 2. **Settings → Pages → Custom domain**: vul `opusmaatwerk.nl` in en zet *Enforce HTTPS* aan zodra dat kan.
