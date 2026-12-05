@@ -60,7 +60,6 @@ const active = ref<Project | null>(null)
   display: block;
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  border-radius: var(--radius);
   background: var(--paper-dim);
 }
 
@@ -84,7 +83,6 @@ const active = ref<Project | null>(null)
   place-items: center;
   width: 2.4rem;
   height: 2.4rem;
-  border-radius: 999px;
   background: rgb(255 255 255 / 0.92);
   color: var(--navy);
   opacity: 0;

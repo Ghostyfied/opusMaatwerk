@@ -14,9 +14,6 @@
   --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
   --font-body: 'Figtree Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-  --radius-s: 10px;
-  --radius: 16px;
-  --radius-l: 24px;
   --shadow: 0 1px 2px rgb(27 34 48 / 0.06), 0 12px 32px -12px rgb(27 34 48 / 0.18);
   --container: 1140px;
   --gutter: clamp(1.25rem, 5vw, 2.5rem);
@@ -97,7 +94,6 @@ button {
 :focus-visible {
   outline: 3px solid var(--wood-light);
   outline-offset: 3px;
-  border-radius: 4px;
 }
 
 ::selection {
@@ -175,7 +171,6 @@ button {
   gap: 0.55rem;
   padding: 0.85rem 1.45rem;
   border: 1.5px solid transparent;
-  border-radius: 999px;
   font-weight: 650;
   font-size: 1rem;
   line-height: 1.2;

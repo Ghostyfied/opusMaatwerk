@@ -36,7 +36,6 @@ import AppIcon from './AppIcon.vue'
   align-items: center;
   gap: 2rem 3rem;
   padding: clamp(2rem, 6vw, 4rem);
-  border-radius: var(--radius-l);
   background:
     radial-gradient(120% 140% at 100% 0%, rgb(217 164 108 / 0.22), transparent 55%),
     var(--navy);

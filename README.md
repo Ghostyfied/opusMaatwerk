@@ -27,6 +27,7 @@ Node 22 of nieuwer is nodig.
 | Werkwijze, tarieven, voorwaarden | `src/data/process.ts` |
 | Teksten op de homepage | `src/pages/HomePage.vue` |
 | Logo | `src/assets/logo.jpg` |
+| Headerfoto op de homepage | `src/assets/hero.jpg` |
 | Portretfoto | `src/assets/tijmen.jpg` |
 | Kleuren en lettertypen | `src/styles/main.css` (bovenaan, onder `:root`) |
 

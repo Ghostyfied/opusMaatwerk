@@ -124,7 +124,6 @@ const firstPaidStep = steps.findIndex((step) => !step.free)
   place-items: center;
   width: 2.8rem;
   height: 2.8rem;
-  border-radius: 999px;
   background: var(--navy);
   font-family: var(--font-display);
   font-size: 1.15rem;
@@ -158,7 +157,6 @@ const firstPaidStep = steps.findIndex((step) => !step.free)
 .divider span {
   display: inline-block;
   padding: 0.6rem 1rem;
-  border-radius: var(--radius-s);
   background: var(--sage);
   font-size: 0.95rem;
   font-weight: 600;
@@ -170,7 +168,6 @@ const firstPaidStep = steps.findIndex((step) => !step.free)
   position: sticky;
   top: calc(var(--header-height) + 1.5rem);
   padding: clamp(1.5rem, 3vw, 2.25rem);
-  border-radius: var(--radius-l);
   background: var(--surface);
   box-shadow: var(--shadow);
 }
@@ -256,7 +253,6 @@ const firstPaidStep = steps.findIndex((step) => !step.free)
   place-items: center;
   width: 1.8rem;
   height: 1.8rem;
-  border-radius: 999px;
   background: var(--paper-dim);
   font-size: 0.85rem;
   font-weight: 700;

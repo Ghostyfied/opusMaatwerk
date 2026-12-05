@@ -106,7 +106,6 @@ onBeforeUnmount(() => {
 .brand img {
   width: 48px;
   height: 48px;
-  border-radius: 8px;
 }
 
 .nav {
@@ -128,7 +127,6 @@ onBeforeUnmount(() => {
   position: absolute;
   inset: auto 0 0 0;
   height: 2px;
-  border-radius: 2px;
   background: var(--wood);
   transform: scaleX(0);
   transform-origin: left;
@@ -151,7 +149,6 @@ onBeforeUnmount(() => {
   width: 2.75rem;
   height: 2.75rem;
   border: 0;
-  border-radius: 999px;
   background: transparent;
   color: var(--navy);
   cursor: pointer;

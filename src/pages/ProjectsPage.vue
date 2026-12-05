@@ -70,7 +70,6 @@ const visible = computed(() =>
   gap: 0.5rem;
   padding: 0.55rem 1.1rem;
   border: 1.5px solid var(--line);
-  border-radius: 999px;
   background: var(--surface);
   font-weight: 600;
   cursor: pointer;

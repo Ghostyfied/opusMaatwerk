@@ -26,7 +26,6 @@ defineProps<{ review: Review }>()
 .review {
   margin: 0;
   padding: clamp(1.5rem, 3vw, 2.25rem);
-  border-radius: var(--radius);
   background: var(--sage);
   break-inside: avoid;
 }

@@ -22,7 +22,6 @@ import ContactBand from './components/ContactBand.vue'
   top: -4rem;
   z-index: 100;
   padding: 0.6rem 1rem;
-  border-radius: var(--radius-s);
   background: var(--navy);
   color: #fff;
   text-decoration: none;

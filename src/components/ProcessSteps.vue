@@ -28,7 +28,6 @@ import { steps } from '../data/process'
   flex-direction: column;
   align-items: flex-start;
   padding: 1.5rem;
-  border-radius: var(--radius);
   background: var(--surface);
 }
 
@@ -54,7 +53,6 @@ p {
 .badge {
   margin-top: 1rem;
   padding: 0.2rem 0.7rem;
-  border-radius: 999px;
   background: var(--sage);
   font-size: 0.8rem;
   font-weight: 650;

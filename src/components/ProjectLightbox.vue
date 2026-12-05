@@ -69,19 +69,19 @@ function onTouchEnd(event: TouchEvent) {
           <p class="title">{{ project.title }}</p>
           <p v-if="count > 1" class="counter">{{ index + 1 }} / {{ count }}</p>
         </div>
-        <button type="button" class="round" @click="dialog?.close()">
+        <button type="button" class="icon-button" @click="dialog?.close()">
           <AppIcon name="close" :size="22" />
           <span class="visually-hidden">Sluiten</span>
         </button>
       </header>
 
       <div class="stage" data-backdrop @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd">
-        <button v-if="count > 1" type="button" class="round nav prev" @click="step(-1)">
+        <button v-if="count > 1" type="button" class="icon-button nav prev" @click="step(-1)">
           <AppIcon name="left" :size="22" />
           <span class="visually-hidden">Vorige foto</span>
         </button>
         <AppPicture :key="photo.picture.img.src" :picture="photo.picture" :alt="photo.alt" sizes="100vw" eager />
-        <button v-if="count > 1" type="button" class="round nav next" @click="step(1)">
+        <button v-if="count > 1" type="button" class="icon-button nav next" @click="step(1)">
           <AppIcon name="right" :size="22" />
           <span class="visually-hidden">Volgende foto</span>
         </button>
@@ -149,7 +149,6 @@ function onTouchEnd(event: TouchEvent) {
   height: auto;
   max-height: 100%;
   min-height: 0;
-  border-radius: var(--radius-s);
   object-fit: contain;
   animation: fade 0.25s ease;
 }
@@ -160,21 +159,20 @@ function onTouchEnd(event: TouchEvent) {
   }
 }
 
-.round {
+.icon-button {
   display: inline-grid;
   place-items: center;
   flex: none;
   width: 2.9rem;
   height: 2.9rem;
   border: 0;
-  border-radius: 999px;
   background: rgb(255 255 255 / 0.12);
   color: #fff;
   cursor: pointer;
   transition: background-color 0.2s;
 }
 
-.round:hover {
+.icon-button:hover {
   background: rgb(255 255 255 / 0.24);
 }
 
